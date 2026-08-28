@@ -1,0 +1,108 @@
+{
+  "project_name": "Trirara Tunggal Putra - Landing Page",
+  "theme": "dark",
+  "theme_description": "Dark industrial art direction, heavy, bold, Awwwards Site-of-the-Day level. Emphasizing structural mass and precision.",
+  "typography": {
+    "headings": {
+      "font_family": "Barlow Condensed, sans-serif",
+      "style": "uppercase, tracking-tighter, font-black",
+      "usage_rules": "Use for all large section headers and hero typography. Never use Inter for headings."
+    },
+    "body": {
+      "font_family": "Manrope, sans-serif",
+      "style": "leading-relaxed, tracking-normal, font-medium"
+    },
+    "accents": {
+      "font_family": "JetBrains Mono, monospace",
+      "style": "uppercase, tracking-[0.2em], text-xs to text-sm",
+      "usage_rules": "Use for overlines, labels, manifesto numbers, and data points."
+    }
+  },
+  "colors": {
+    "background": "#050505",
+    "surface": "#121212",
+    "surface_elevated": "#1A1A1A",
+    "primary": "#FF5A00",
+    "primary_hover": "#E04F00",
+    "text_primary": "#FFFFFF",
+    "text_secondary": "#A1A1AA",
+    "border": "#27272A",
+    "rules": "No generic gradients. Use flat dark backgrounds with high-contrast safety orange for CTAs and critical accents. Use a 1px border with 10% opacity for separating grid items."
+  },
+  "layouts": {
+    "container": "max-w-[1400px] mx-auto px-6 md:px-12",
+    "spacing": "Generous spacing. Use py-24 or py-32 for sections.",
+    "grid_system": "Bento Grid Protocol. Heavy use of asymmetrical grids for services and fleet showcase. E.g., grid-cols-1 md:grid-cols-12 with items spanning varying columns."
+  },
+  "motion": {
+    "smooth_scroll": "MANDATORY: Use lenis or @studio-freight/lenis for momentum scrolling.",
+    "hero_reveal": "MANDATORY: Kinetic hero with masked line-by-line reveal using framer-motion.",
+    "parallax": "Subtle image parallax on scroll for hero background and fleet showcase images.",
+    "marquee": "Slow editorial ribbon using react-fast-marquee. Use bold outline text or solid massive text.",
+    "micro_interactions": "Hover states on all buttons and cards. Cards should have a subtle 1px border glow or color shift on hover."
+  },
+  "visual_enhancers": {
+    "overlays": "Hero images must use bg-black/40 to bg-black/60 to ensure text readability.",
+    "borders": "Expose the skeleton. Use technical grid borders (border-collapse style) for the Experience/Manifesto section.",
+    "textures": "Add a very subtle noise/grain overlay fixed to the screen to remove digital flatness."
+  },
+  "media": {
+    "image_urls": {
+      "hero_background": {
+        "url": "https://images.unsplash.com/photo-1781546441738-b85e43e733e3?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1NzR8MHwxfHNlYXJjaHwyfHxleGNhdmF0b3IlMjBtaW5pbmclMjBzaXRlfGVufDB8fHx8MTc4NzkxOTM0NXww&ixlib=rb-4.1.0&q=85",
+        "description": "Vast open-pit mine with large excavators, used as the main hero background with a dark overlay."
+      },
+      "fleet_excavator": {
+        "url": "https://images.unsplash.com/photo-1773391704146-25f5e9e5fae7?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1NzR8MHwxfHNlYXJjaHwxfHxleGNhdmF0b3IlMjBtaW5pbmclMjBzaXRlfGVufDB8fHx8MTc4NzkxOTM0NXww&ixlib=rb-4.1.0&q=85",
+        "description": "Giant excavator machine."
+      },
+      "fleet_dump_truck": {
+        "url": "https://images.unsplash.com/photo-1622645636770-11fbf0611463?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxODl8MHwxfHNlYXJjaHwyfHxkdW1wJTIwdHJ1Y2slMjBtaW5pbmd8ZW58MHx8fHwxNzg3OTE5MzQ1fDA&ixlib=rb-4.1.0&q=85",
+        "description": "Yellow Caterpillar haul truck."
+      },
+      "fleet_crane": {
+        "url": "https://images.unsplash.com/photo-1673978481178-b4d72cfd2fb9?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzF8MHwxfHNlYXJjaHw0fHxjcmFuZSUyMGNvbnN0cnVjdGlvbiUyMHNpdGV8ZW58MHx8fHwxNzg3OTE5MzQ1fDA&ixlib=rb-4.1.0&q=85",
+        "description": "Crane standing on top of construction."
+      },
+      "experience_mining": {
+        "url": "https://images.unsplash.com/photo-1690897606066-0aa88b849203?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjY2NzZ8MHwxfHNlYXJjaHwzfHxtaW5pbmclMjBzaXRlJTIwc3Vuc2V0fGVufDB8fHx8MTc4NzkxOTM0NXww&ixlib=rb-4.1.0&q=85",
+        "description": "Large open pit mining site at sunset."
+      }
+    },
+    "treatment": "Real heavy-equipment photography treated deliberately (spotlight, clipped frames). High contrast."
+  },
+  "sections_and_components": {
+    "Navbar": "Crystal Glassmorphism over hero (backdrop-blur-xl bg-black/40). Contains Logo and WhatsApp CTA.",
+    "Hero": "Full height (min-h-screen). Background image parallax. Foreground: Massive H1 typography (e.g., 'MEMBANGUN KEKUATAN. MENGGERAKKAN INDUSTRI.') with Framer Motion masked line reveals.",
+    "Services": "Bento Grid layout (Tetris style). Cards with sharp edges, dark gray surface backgrounds, 1px border. Highlight icon in safety orange.",
+    "Fleet Showcase": "Asymmetric image gallery. Images should be clipped in rigid rectangular frames. Add slight hover zoom (scale 1.05) on images.",
+    "Experience / Manifesto": "Numbered chapters (01, 02, 03). Grid borders style. List placeholder official mining company partners.",
+    "Marquee": "Slow moving, massive typography 'TRIRARA TUNGGAL PUTRA - HEAVY EQUIPMENT - LOGISTICS -'. Use react-fast-marquee.",
+    "Contact Form": "Saved to database. Use Shadcn UI (Input, Textarea, Button). Raw, sharp form inputs with 0px border radius.",
+    "WhatsApp Button": "Fixed floating button or prominent CTA in nav/footer. Use #25D366 (WhatsApp Green) or match primary theme if strictly requested, but WhatsApp green is recognizable."
+  },
+  "accessibility": {
+    "contrast": "Ensure white text on #050505 background. Safety orange must have high contrast text (black text on orange button).",
+    "aria": "Include aria-labels for icon buttons and the marquee."
+  },
+  "instructions_to_main_agent": [
+    "IMPORTANT: You have .js and .jsx files, NOT .tsx. Do not write TypeScript types in components.",
+    "Install required dependencies: framer-motion, @studio-freight/lenis (or lenis), react-fast-marquee, lucide-react.",
+    "DO NOT center align the entire app container.",
+    "Use custom Google Fonts (Barlow Condensed, Manrope, JetBrains Mono) via index.css or Google Web Fonts link in index.html.",
+    "Apply 'data-testid' to all interactive elements for robust testing.",
+    "For the Shadcn Form, adapt it to raw React/Tailwind since it's a .js environment without TS.",
+    "Ensure dark theme is hardcoded as default (bg-[#050505] text-white).",
+    "Never use fully transparent backgrounds for components with text overlays (like Navbars), use backdrop-blur + semi-transparent color."
+  ],
+  "UNIVERSAL_GUIDELINES_FOR_MAIN_AGENT": [
+    "You tend to converge toward generic, 'on distribution' outputs. Avoid this: make creative, distinctive frontends that surprise and delight.",
+    "Don't make generic centered layouts, simplistic gradients, and uniform styling.",
+    "Create depth through layered design elements with z-index hierarchy.",
+    "Use glass-morphism effects with backdrop filters (12-24px blur).",
+    "You MUST NOT apply universal transition (e.g., transition: all). Always add transitions for specific interactive elements.",
+    "You MUST NOT center align the app container.",
+    "Every interaction needs micro-animations - hover states, transitions, parallax effects, and entrance animations.",
+    "Use 2-3x more spacing than feels comfortable. Cramped designs look cheap."
+  ]
+}

@@ -34,7 +34,7 @@ export default function Hero() {
           className="font-mono-tech text-xs md:text-sm uppercase tracking-[0.35em] text-[#ff5a00] mb-6"
           data-testid="hero-overline"
         >
-          PT. Trirara Tunggal Putra — Heavy Equipment Solutions
+          Trirara Tunggal Putra — Heavy Equipment Solutions
         </motion.p>
 
         <h1 className="font-condensed font-black uppercase leading-[0.88] tracking-tight text-[16vw] md:text-[9.5vw] lg:text-[8.2vw]">

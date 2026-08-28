@@ -1,4 +1,4 @@
-export const WA_NUMBER = "6281200000000";
+export const WA_NUMBER = "6281243920403";
 export const WA_LINK = `https://wa.me/${WA_NUMBER}?text=${encodeURIComponent(
   "Halo PT. Trirara Tunggal Putra, saya ingin menanyakan layanan sewa alat berat."
 )}`;

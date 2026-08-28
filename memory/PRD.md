@@ -23,7 +23,10 @@
 - Showcase armada asimetris (ekskavator, dump truck, crane, site tambang) dengan hover zoom
 - Manifesto bernomor 01–03 + daftar mitra tambang placeholder (ditandai "nama contoh")
 - Form permintaan penawaran tersimpan ke MongoDB + toast sukses/gagal
-- Tombol WhatsApp (navbar, hero, kontak, floating) — nomor placeholder +62 812-0000-0000
+- Tombol WhatsApp (navbar, hero, kontak, floating) — nomor asli +62 812-4392-0403
+
+## Update 2026-08-28 (kontak resmi)
+- WA: 081243920403 (wa.me/6281243920403), Email: gunturg1311@gmail.com, Alamat: Citraland Tallasa City, Kota Makassar
 - Noise overlay, smooth scroll lenis, scroll-reveal semua seksi
 
 ## Verified

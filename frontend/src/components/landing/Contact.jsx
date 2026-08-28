@@ -46,15 +46,15 @@ export default function Contact() {
           <div className="mt-12 space-y-6">
             <div className="flex items-center gap-4">
               <Phone size={20} className="text-[#ff5a00]" />
-              <span className="font-mono-tech text-sm text-zinc-300">+62 812-0000-0000</span>
+              <span className="font-mono-tech text-sm text-zinc-300">+62 812-4392-0403</span>
             </div>
             <div className="flex items-center gap-4">
               <Mail size={20} className="text-[#ff5a00]" />
-              <span className="font-mono-tech text-sm text-zinc-300">info@triraratunggalputra.co.id</span>
+              <span className="font-mono-tech text-sm text-zinc-300">gunturg1311@gmail.com</span>
             </div>
             <div className="flex items-center gap-4">
               <MapPin size={20} className="text-[#ff5a00]" />
-              <span className="font-mono-tech text-sm text-zinc-300">Jakarta — melayani seluruh Indonesia</span>
+              <span className="font-mono-tech text-sm text-zinc-300">Citraland Tallasa City, Kota Makassar</span>
             </div>
           </div>
 

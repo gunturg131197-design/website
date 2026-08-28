@@ -14,6 +14,15 @@ define( 'TTP_NOTIFY_EMAIL', 'gunturg1311@gmail.com' );
 function ttp_setup() {
 	add_theme_support( 'title-tag' );
 	add_theme_support( 'post-thumbnails' );
+	add_theme_support(
+		'custom-logo',
+		array(
+			'height'      => 120,
+			'width'       => 320,
+			'flex-height' => true,
+			'flex-width'  => true,
+		)
+	);
 	register_nav_menus( array( 'primary' => __( 'Menu Utama', 'trirara-tunggal-putra' ) ) );
 }
 add_action( 'after_setup_theme', 'ttp_setup' );

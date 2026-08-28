@@ -19,10 +19,14 @@ if ( ! defined( 'ABSPATH' ) ) {
 <div class="ttp-noise" aria-hidden="true"></div>
 <header class="ttp-nav" id="ttp-nav">
 	<div class="ttp-nav-inner">
-		<a class="ttp-logo" href="<?php echo esc_url( home_url( '/' ) ); ?>">
-			<span class="ttp-logo-mark">TTP</span>
-			<span class="ttp-logo-text">Trirara<small>Tunggal Putra</small></span>
-		</a>
+		<?php if ( has_custom_logo() ) : ?>
+			<span class="ttp-logo" style="text-decoration:none"><?php the_custom_logo(); ?></span>
+		<?php else : ?>
+			<a class="ttp-logo" href="<?php echo esc_url( home_url( '/' ) ); ?>">
+				<span class="ttp-logo-mark">TTP</span>
+				<span class="ttp-logo-text">Trirara<small>Tunggal Putra</small></span>
+			</a>
+		<?php endif; ?>
 		<nav class="ttp-nav-links" aria-label="Navigasi utama">
 			<a href="#layanan">Layanan</a>
 			<a href="#armada">Armada</a>

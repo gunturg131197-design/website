@@ -11,10 +11,14 @@ if ( ! defined( 'ABSPATH' ) ) {
 	<div class="ttp-container">
 		<div class="ttp-footer-grid">
 			<div>
-				<a class="ttp-logo" href="<?php echo esc_url( home_url( '/' ) ); ?>">
-					<span class="ttp-logo-mark">TTP</span>
-					<span class="ttp-logo-text">Trirara <span style="color:#71717a">Tunggal Putra</span></span>
-				</a>
+				<?php if ( has_custom_logo() ) : ?>
+					<span class="ttp-logo" style="text-decoration:none"><?php the_custom_logo(); ?></span>
+				<?php else : ?>
+					<a class="ttp-logo" href="<?php echo esc_url( home_url( '/' ) ); ?>">
+						<span class="ttp-logo-mark">TTP</span>
+						<span class="ttp-logo-text">Trirara <span style="color:#71717a">Tunggal Putra</span></span>
+					</a>
+				<?php endif; ?>
 				<p class="about">Mitra terpercaya penyedia solusi alat berat untuk industri tambang dan konstruksi di seluruh Indonesia.</p>
 			</div>
 			<div>

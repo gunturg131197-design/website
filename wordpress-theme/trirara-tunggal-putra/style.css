@@ -60,6 +60,8 @@ body.ttp-body {
   display: flex; align-items: center; justify-content: space-between;
 }
 .ttp-logo { display: flex; align-items: center; gap: 12px; text-decoration: none; color: #fff; }
+.ttp-logo .custom-logo-link { display: flex; align-items: center; }
+.ttp-logo .custom-logo { max-height: 48px; width: auto; display: block; }
 .ttp-logo-mark {
   width: 36px; height: 36px; background: var(--ttp-orange); color: #000;
   display: flex; align-items: center; justify-content: center;

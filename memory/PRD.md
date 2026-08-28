@@ -27,6 +27,11 @@
 
 ## Update 2026-08-28 (kontak resmi)
 - WA: 081243920403 (wa.me/6281243920403), Email: gunturg1311@gmail.com, Alamat: Citraland Tallasa City, Kota Makassar
+
+## Update 2026-08-28 (notifikasi email)
+- Setiap POST /api/contacts kini mengirim email notifikasi HTML bermerek ke OWNER_EMAIL (gunturg1311@gmail.com) via Emergent managed Resend (EMERGENT_EMAIL_KEY di backend/.env)
+- Email gagal tidak menggagalkan penyimpanan pesan (fail-soft, tercatat di log)
+- Hero: awalan "PT." dihapus dari overline sesuai permintaan user
 - Noise overlay, smooth scroll lenis, scroll-reveal semua seksi
 
 ## Verified

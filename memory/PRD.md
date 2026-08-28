@@ -32,6 +32,11 @@
 - Setiap POST /api/contacts kini mengirim email notifikasi HTML bermerek ke OWNER_EMAIL (gunturg1311@gmail.com) via Emergent managed Resend (EMERGENT_EMAIL_KEY di backend/.env)
 - Email gagal tidak menggagalkan penyimpanan pesan (fail-soft, tercatat di log)
 - Hero: awalan "PT." dihapus dari overline sesuai permintaan user
+
+## Update 2026-08-28 (theme WordPress)
+- Theme WordPress lengkap dibuat di /app/wordpress-theme/trirara-tunggal-putra/ (zip: trirara-tunggal-putra.zip)
+- Isi: style.css (header theme + seluruh CSS), functions.php (CPT ttp_quote + AJAX handler + wp_mail ke gunturg1311@gmail.com), front-page.php, header/footer.php, index.php, js/main.js
+- Form penawaran tersimpan sebagai post type "Permintaan Penawaran" di wp-admin + email via wp_mail (perlu SMTP plugin di WP untuk deliverability)
 - Noise overlay, smooth scroll lenis, scroll-reveal semua seksi
 
 ## Verified
